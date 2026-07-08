@@ -1,19 +1,81 @@
+#include <iostream>
 
-
-//Funktion zum Zeilenweiße ausgeben des Spielfeldes
-void printBoard(){
-
+/**
+ * @brief initialize the game board
+ * @param board 2D array representing the game board
+ * @return void
+ */
+void initializeBoard(int board[6][7]){
+    for (int i = 0; i < 6; i++)
+    {
+        for (int j = 0; j < 7; j++)
+        {
+            board[i][j] = 0;
+        }
+    };
 };
 
+/**
+ * @brief linewise output of the game board
+ * @param board 2D array representing the game board
+ * @return void
+ */
+void printBoard(int board[6][7]){
+    for (int i = 0; i<6; i++)
+    {
+        for (int j = 0; j<7; j++)
+        {
+            std::cout << board[i][j] << " ";
 
-//Funktion zum wählen der Spalte
+        }
+        std::cout << std::endl;
 
+    }
+};
 
-//Funktion zum prüfen der Gültigkeit der gewählten Spalte
+/**
+ * @brief select column
+ * @param 
+ * @return void
+ */
+int selectColumn(){
+    int column;
+    std::cout << "Select a column (0-6)!" << std::endl;
+
+    std::cin >> column;
+    std::cout << "You selected column: " << column << std::endl;
+    return column;
+}
+
+ /**
+ * @brief check the validity of the selected column
+ * @param column the column number to check
+ * @return bool
+ */
+
+/**
+ * @brief check if win condition is met
+ * @param 
+ * @return bool
+ */
+
+bool checkWin(){
+    
+} 
+
+/**
+ * @brief main function
+ * @param 
+ * @return void
+ */
+
 
 
 
 int main(){
+    int board[6][7];
+    initializeBoard(board);
+    printBoard(board);
 
     return 0;
 };
