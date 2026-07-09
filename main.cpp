@@ -55,13 +55,35 @@ int selectColumn(){
 
 /**
  * @brief check if win condition is met
- * @param 
- * @return bool
+ * @param board 2D array representing the game board
+ * @return int
  */
 
-bool checkWin(){
-    
-} 
+int checkWin(int board[6][7]){
+    // find place in field that is not empty and check if player 1 or 2
+    for (int i = 0; i<6; i++)
+    {
+        for (int j = 0; j<7; j++)
+        {
+            if (board[i][j] != 0)
+            {
+                int stone = board[i][j];
+                // check win condition
+
+                //check horizontal
+                if (j <= 3 && board[i][j+1] == stone && board[i][j+2] == stone && board[i][j+3] == stone)
+                {
+                    return stone;
+                }
+                
+
+
+
+            }
+        }
+    }
+    return 0;
+}
 
 /**
  * @brief main function
